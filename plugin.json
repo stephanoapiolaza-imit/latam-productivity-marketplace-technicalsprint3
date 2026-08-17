@@ -1,0 +1,12 @@
+{
+  "name": "react-atomic-plugin-technicalsprint3",
+  "version": "1.2.0",
+  "description": "Suite de herramientas para generar componentes React con Atomic Design.",
+  "author": {
+    "name": "Stephano Apiolaza"
+  },
+  "keywords": ["react", "atomic design", "component generator", "frontend architecture"],
+  "category": "frontend",
+  "agents": "agents/",
+  "skills": "skills/"
+}
